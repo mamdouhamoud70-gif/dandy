@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff0f5;
+  color: #333;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #d16ba5, #fbc2eb);
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Nav */
+.nav .icon,
+.nav .lang {
+  background: none;
+  border: none;
+  font-size: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 34px;
+}
+
+.hero span {
+  color: #d16ba5;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.btn.main {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background: #d16ba5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Section */
+.section {
+  padding: 50px 20px;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #d16ba5;
+}
+
+/* Products */
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  width: 220px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+}
+
+.price {
+  color: #d16ba5;
+  font-weight: bold;
+}
+
+.product-card button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #d16ba5;
+  color: white;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background: #d16ba5;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer .social a {
+  font-size: 22px;
+  margin: 0 8px;
+}
+
+.copy {
+  margin-top: 15px;
+  font-size: 14px;
+}
